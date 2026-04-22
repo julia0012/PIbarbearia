@@ -7,20 +7,16 @@ header('Content-Type: application/json');
 
 try {
     require_once '../includes/config.php'; 
-
     $data = $_GET['data'] ?? null;
-
     // Corrige formato BR → SQL
     if ($data && strpos($data, '/') !== false) {
         $partes = explode('/', $data);
         $data = $partes[2] . '-' . $partes[1] . '-' . $partes[0];
     }
-
     if (!$data) {
         echo json_encode([]);
         exit;
     }
-
     $inicio    = "09:00";
     $fim       = "23:00"; 
     $intervalo = 30;
