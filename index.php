@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <link rel="stylesheet" href="./css/reset.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+  <script src="./js/script.js"></script>
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/carrossel.css">
+
+
+  <title>Imperial Barbershop</title>
+    <link rel="icon" type="image/x-icon" href="./img/imperial_barbershop_logo.ico">
+</head>
+
+<body>
+          <?php
+$basePath = './';
+include './includes/header.php';
+?>
+
+  <main>
+    <a id="Inicio"></a>
+    <section class="inicio">
+      <div id="carouselExampleCaptions" class="carousel slide">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="button active"
+            aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" class="button"
+            aria-label="Slide 2"></button>
+
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="./img/imperial_barbershop_cropped.png" class="d-block w-100 img__carrossel" alt="...">
+            <div class="carousel-caption d-none d-md-block">
+              <div class="carrossel__texto">
+                <h5 class="carrossel__titulo">O lugar para grandes homens</h5>
+                <p class="carrossel__p">Na Imperial Barbershop oferecemos mais que cabelo, barba e bigode. Aqui você
+                  encontra e faz amigos enquanto relaxa e recebe um atendimento personalizado com profissionais
+                  altamente
+                  qualificados.</p>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="./img/imagendefundo.jpg" class="d-block w-100 img__carrossel" alt="...">
+            <div class="carousel-caption d-none d-md-block">
+              <div class="carrossel__texto">
+                <h5 class="carrossel__titulo">Estilo, conforto e tradição</h5>
+                <p class="carrossel__p">Um espaço pensado para você relaxar com estilo: cadeiras clássicas, decoração de
+                  primeira e aquele toque vintage que transforma o corte em uma experiência.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="Objetivos">
+      <div class="backgroundimg2">
+
+        <div class="box1">
+          <p class="box__titulo">Nosso Objetivo</p>
+          <p class="box__texto">Temos como objetivo proporcionar cortes e cuidados com estilo, qualidade e
+            personalidade, garantindo a
+            melhor experiência para cada cliente. Aqui, você não apenas corta o cabelo – você reforça sua
+            identidade!</p>
+        </div>
+        <a id="Objetivos"></a>
+        <div class="box2">
+          <p class="box__titulo">Nossas marcas</p>
+          <p class="box__texto">Trabalhamos com as melhores marcas do mercado para garantir qualidade, estilo
+            e cuidado com seu
+            visual. Dos produtos premium para barba e cabelo aos acessórios essenciais, oferecemos o que há
+            de
+            melhor para você!</p>
+        </div>
+
+      </div>
+    </section>
+
+    <a id="servicos"></a>
+    <section class="servicos">
+      <h2 class="servicos__titulo">O que oferecemos</h2>
+      <div class="linha-vermelha"></div>
+      <p class="subtitulo">Veja Nossos Serviçoes.</p>
+      <div class="grade-cards">
+        <div class="linha-cima">
+          <a class="card" href="./corte/corte.php" target="_self"
+            style="background-image: url('./img/maxresdefault.jpg');">
+            <div class="texto-card">
+              <h3>Corte</h3>
+              <p>Feito com base na estética e harmonia adequadas para o formato do seu rosto.</p>
+            </div>
+          </a>
+
+          <a class="card" href="./barba/barba.php" target="_self"
+            style="background-image: url('./img/barba-desenhada.jpg');">
+            <div class="texto-card">
+              <h3>Barba</h3>
+              <p>O tratamento que sua barba merece, feito com navalha e máquina e produtos que hidratam os pelos do
+                rosto.</p>
+            </div>
+          </a>
+        </div>
+
+        <a class="card" href="./maquina/maquina.php" target="_self"
+          style="background-image: url('./img/istockphoto-1320661603-612x612.jpg');">
+          <div class="texto-card">
+            <h3>Máquina</h3>
+            <p>Cortes apenas com a máquina de cabelo, neste serviço o uso de pente varia conforme o serviço realizado.
+            </p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+<section class="contato">
+
+  <form id="form-contato" action="comunicacao/faleconosco.php" method="POST">
+    <h2>FALE CONOSCO</h2>
+    <a id="contato"></a>
+    
+    <div class="input-group">
+      <input type="text" name="nome" placeholder="Nome:" required>
+      <input type="text" name="telefone" placeholder="Telefone:" required>
+    </div>
+    
+    <input type="email" name="email" placeholder="E-mail:" required>
+    <input type="text" name="assunto" placeholder="Assunto:" required>
+    <textarea name="mensagem" placeholder="Mensagem:" required></textarea>
+    
+    <button type="submit">Enviar</button>
+  </form>
+<?php if (isset($_GET['msg'])): ?>
+<script>
+    const params = new URLSearchParams(window.location.search);
+    const status = params.get('msg');
+
+    if (status === 'sucesso') {
+        alert("✅ Mensagem enviada com sucesso!");
+    } else if (status === 'erro') {
+        alert("❌ Ocorreu um erro ao enviar a mensagem.");
+    }
+
+    // Limpa a URL para o alerta não aparecer de novo se o usuário der F5
+    window.history.replaceState(null, null, window.location.pathname);
+</script>
+<?php endif; ?>
+  
+  <div class="info-contato">
+    <div class="bloco">
+      <h3>TELEFONE:</h3>
+      <p>(55)13988-980002</p>
+    </div>
+
+    <div class="bloco">
+      <h3>Endereço:</h3>
+      <p>Avenida Ana Costa, 257 -<br> Gonzaga, Santos, SP</p>
+    </div>
+  </div>
+
+</section>
+  </main>
+
+  <?php
+$basePath = './';
+include './includes/footer.php';
+?>
+
+
+</body>
+
+</html>

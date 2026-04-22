@@ -1,0 +1,324 @@
+@import url('https://fonts.googleapis.com/css2?family=Just+Me+Again+Down+Here&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Italianno&display=swap');
+
+/* RESET */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+/* BODY */
+body{
+  font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+  background:black;
+  display:flex;
+  flex-direction:column;
+  min-height:100vh;
+}
+
+/* HEADER */
+.header{
+  background:black;
+  border-bottom:3px solid #8B0000;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:80px;
+  padding:10px 30px;
+  position:relative;
+}
+
+.logo img{
+  height:100px;
+}
+
+/* MENU */
+.navigation ul{
+  display:flex;
+  gap:35px;
+  list-style:none;
+}
+
+.navigation a,
+.social-icons a{
+  color:white;
+  text-decoration:none;
+}
+
+.navigation a:hover{
+  color:#8B0000;
+}
+
+/* LOGIN / CADASTRO */
+.social-icons{
+  display:flex;
+  gap:15px;
+  align-items:center;
+}
+
+.social-icons a:first-child{
+  border-right:1px solid white;
+  padding-right:15px;
+}
+
+/* BOTÃO HAMBURGUER */
+.menu-toggle{
+  display:none;
+  font-size:2rem;
+  color:white;
+  cursor:pointer;
+}
+
+/* FORM */
+.container{
+  background:#111;
+  padding:40px 35px;
+  margin:180px auto 60px;
+  border-radius:14px;
+  width:100%;
+  max-width:400px;
+  text-align:center;
+  border:1px solid #1f1f1f;
+  box-shadow:
+    0 0 0 1px #8B0000,
+    0 0 25px rgba(139,0,0,.25),
+    0 0 60px rgba(139,0,0,.1);
+  animation:fadeUp .6s ease;
+}
+
+@keyframes fadeUp{
+  from{opacity:0; transform:translateY(25px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+.container h1{
+  color:white;
+  margin-bottom:5px;
+}
+
+.container p{
+  color:#aaa;
+  font-size:14px;
+  margin-bottom:20px;
+}
+
+/* LABELS */
+form label{
+  display:block;
+  text-align:left;
+  color:#ccc;
+  margin:14px 0 6px;
+}
+
+/* INPUTS */
+input{
+  width:100%;
+  padding:11px;
+  border-radius:8px;
+  border:1px solid #333;
+  background:#1a1a1a;
+  color:white;
+  transition:.25s;
+}
+
+input:focus{
+  border-color:#8B0000;
+  box-shadow:0 0 8px rgba(139,0,0,.5);
+  transform:scale(1.02);
+  outline:none;
+}
+
+/* BOTÃO */
+button{
+  margin-top:22px;
+  background:#8B0000;
+  padding:13px;
+  border-radius:8px;
+  border:none;
+  width:100%;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+  transition:.25s;
+}
+
+button:hover{
+  background:#b30000;
+  box-shadow:0 0 15px rgba(139,0,0,.4);
+}
+
+button:active{
+  transform:scale(.96);
+}
+
+/* LINK LOGIN */
+.texto{
+  margin-top:20px;
+  color:#aaa;
+}
+
+.texto a{
+  color:#ff2b2b;
+}
+
+.texto a:hover{
+  text-shadow:0 0 8px red;
+}
+
+/* FOOTER */
+.footer{
+  background:#000;
+  color:#fff;
+  border-top:3px solid #8B0000;
+  width:100%;
+  margin-top:auto;
+}
+
+.footer-container{
+  max-width:1200px;
+  margin:0 auto;
+  padding:40px 20px;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:40px;
+}
+
+.footer-col{
+  flex:1 1 220px;
+  display:flex;
+  flex-direction:column;
+}
+
+.footer-col--logo{
+  align-items:center;
+  justify-content:center;
+}
+
+.footer-title{
+  font-size:1.4rem;
+  margin-bottom:10px;
+}
+
+.footer-list{
+  list-style:none;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+
+.footer-list a{
+  color:#fff;
+  text-decoration:none;
+}
+
+.footer-list a:hover{
+  color:#8B0000;
+}
+
+.footer-social{
+  display:flex;
+  gap:18px;
+  margin-top:10px;
+}
+
+.footer-social a{
+  color:#fff;
+  font-size:1.8rem;
+}
+
+.footer-social a:hover{
+  color:#8B0000;
+}
+
+.footer-img{
+  width:180px;
+  max-width:100%;
+  height:auto;
+}
+
+.copyright{
+  text-align:center;
+  margin-top:30px;
+  padding-top:20px;
+  border-top:1px solid #333;
+  font-size:.9rem;
+  color:#777;
+}
+
+
+/* ========================= */
+/* TABLET */
+/* ========================= */
+@media (max-width:900px){
+
+  .header{
+    justify-content:space-between;
+    gap:20px;
+  }
+
+  .footer-container{
+    justify-content:center;
+    text-align:center;
+  }
+
+  .footer-col{
+    align-items:center;
+  }
+}
+
+/* ========================= */
+/* CELULAR */
+/* ========================= */
+@media (max-width:600px){
+
+  .menu-toggle{
+    display:inline-block;
+  }
+
+  .navigation{
+    position:absolute;
+    top:100%;
+    left:0;
+    width:100%;
+    background:black;
+    display:none;
+    border-top:2px solid #8B0000;
+  }
+
+  .navigation.active{
+    display:block;
+  }
+
+  .navigation ul{
+    flex-direction:column;
+    align-items:center;
+    padding:25px 0;
+  }
+
+  .social-icons{
+    display:none;
+  }
+
+  .logo img{
+    height:70px;
+  }
+
+  .container{
+    margin:140px 15px 40px;
+    padding:30px 20px;
+  }
+
+  .footer-container{
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .footer-img{
+    width:140px;
+  }
+    .menu-toggle{
+    display:block !important;
+  }
+}

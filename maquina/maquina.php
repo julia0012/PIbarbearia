@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <link rel="stylesheet" href="./css/reset.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="../css/maquina.css">
+    <script src="../js/maquina.js"></script>
+    <title>Máquinas - Imperial Barbearia</title>
+      <link rel="icon" type="image/x-icon" href="../img/imperial_barbershop_logo.ico">
+      <link rel="stylesheet" href="../css/style.css">
+
+    
+</head>
+
+<body>
+    <!-- Cabeçalho -->
+        <?php
+$basePath = '../';
+include '../includes/header.php';
+?>
+
+    <!-- Conteúdo principal -->
+    <main class="principal">
+        <section class="destaque-servico">
+            <h1>Máquinas</h1>
+        </section>
+
+        <div class="conteudo-servico">
+            <section class="introducao-servico">
+                <h2>Serviços de Máquinas</h2>
+                <p>Na Imperial Barbearia, cuidamos da sua barba com técnicas tradicionais e produtos premium. Nossos
+                    barbeiros são especialistas em modelagem, hidratação e cuidados com a barba, garantindo sempre o
+                    melhor resultado para seu estilo.</p>
+            </section>
+
+            <section class="opcoes-servico">
+                <article class="cartao-servico">
+                    <img src="../maquina.img/haircut2.jpg"
+                        alt="Barba Tradicional">
+                    <div class="conteudo-cartao">
+                        <h3>Barba Máquina Tradicional</h3>
+                        <p>Modelagem completa da barba com tesoura e navalha, seguida de toalha quente e finalização com
+                            produtos profissionais para um acabamento impecável.</p>
+                        <div class="preco-servico">R$ 50,00</div>
+                        <a href="../cliente/agendamentomaquina.php?servico=13" class="botao">Agendar Este Corte</a>
+                    </div>
+                </article>
+
+                <article class="cartao-servico">
+                    <img src="../maquina.img/20972.jpg"
+                        alt="Barba Premium">
+                    <div class="conteudo-cartao">
+                        <h3>Barba Máquina Premium</h3>
+                        <p>Além da modelagem tradicional, inclui esfoliação, hidratação profunda e massagem facial para
+                            relaxamento e revitalização da pele.</p>
+                        <div class="preco-servico">R$ 80,00</div>
+                        <a href="../cliente/agendamentomaquina.php?servico=14" class="botao">Agendar Este Corte</a>
+                    </div>
+                </article>
+
+                <article class="cartao-servico">
+                    <img src="../maquina.img/26258.jpg"
+                        alt="Barba Completa">
+                    <div class="conteudo-cartao">
+                        <h3>Barba Máquina Completa</h3>
+                        <p>Serviço completo que inclui modelagem, hidratação, coloração (se necessário) e finalização
+                            com óleo e pomada para um visual impecável.</p>
+                        <div class="preco-servico">R$ 120,00</div>
+                        <a href="../cliente/agendamentomaquina.php?servico=15" class="botao">Agendar Este Corte</a>
+                    </div>
+                </article>
+
+                <!-- Novos cards adicionados -->
+                <article class="cartao-servico">
+                    <img src="../maquina.img/Barba maquina.jpg"
+                        alt="Pigmentação de Barba">
+                    <div class="conteudo-cartao">
+                        <h3>Pigmentação de Barba</h3>
+                        <p>Técnica especializada para uniformizar a cor da barba, disfarçando falhas e deixando com
+                            aspecto mais denso e uniforme.</p>
+                        <div class="preco-servico">R$ 90,00</div>
+                        <a href="../cliente/agendamentomaquina.php?servico=16" class="botao">Agendar Este Corte</a>
+                    </div>
+                </article>
+
+                <article class="cartao-servico">
+                    <img src="../maquina.img/Barba Navalha.jpg"
+                        alt="Pigmentação + Corte">
+                    <div class="conteudo-cartao">
+                        <h3>Pigmentação + Corte</h3>
+                        <p>Combinação perfeita: pigmentação para uniformizar a cor e corte profissional para dar formato
+                            e estilo à sua barba.</p>
+                        <div class="preco-servico">R$ 140,00</div>
+                        <a href="../cliente/agendamentomaquina.php?servico=17" class="botao">Agendar Este Corte</a>
+                    </div>
+                </article>
+
+                <article class="cartao-servico">
+                    <img src="../maquina.img/haircut1.jpg"
+                        alt="Barba Personalizada">
+                    <div class="conteudo-cartao">
+                        <h3>Barba Personalizada</h3>
+                        <p>Serviço VIP com análise completa do seu tipo de barba e rosto para criar um estilo único e
+                            personalizado para você.</p>
+                        <div class="preco-servico">R$ 150,00</div>
+                        <a href="../cliente/agendamentomaquina.php?servico=18" class="botao">Agendar Este Corte</a>
+                    </div>
+                </article>
+            </section>
+
+            <!-- Carrossel de imagens -->
+            <div class="carrossel-container">
+              <h2 id="clientes">VEJA AQUI NOSSOS CLIENTES SATISFEITOS</h2>
+
+                <div class="carrossel" id="carrossel">
+                    <img src="../maquina.img/hipster-afroamericano-barbudo.jpg"
+                        alt="Barba estilo 1">
+                    <img src="../maquina.img/peluquero-en-el-trabajo.jpg"
+                        alt="Barba estilo 2">
+                    <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80"
+                        alt="Barba estilo 3">
+                    <img src="../maquina.img/sobrancelha.jpg"
+                        alt="Barba estilo 4">
+                    <img src="../maquina.img/haircut1.jpg"
+                        alt="Barba estilo 5">
+                </div>
+                <div class="carrossel-controle">
+                    <button class="carrossel-btn" id="btn-anterior">&#10094;</button>
+                    <button class="carrossel-btn" id="btn-proximo">&#10095;</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Rodapé -->
+     <?php
+$basePath = '../';
+include '../includes/footer.php';
+?>
+   
+</body>
+
+</html>
